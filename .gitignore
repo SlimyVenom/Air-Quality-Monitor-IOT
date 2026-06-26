@@ -1,0 +1,11 @@
+.vscode/
+
+build/
+
+*.o
+*.obj
+*.bin
+*.elf
+
+.DS_Store
+Thumbs.db
